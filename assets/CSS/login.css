@@ -1,0 +1,152 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    min-height: 100vh;
+    background: #f8eedb;
+    color: #454b3e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CONTAINER LOGIN */
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* KOTAK LOGIN */
+.login-box {
+    background: #fff8e9;
+    padding: 40px 35px;
+    border: 1px solid #e9dcc7;
+    border-radius: 17px;
+    box-shadow: 0 8px 25px rgba(53, 84, 67, 0.10);
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    color: #355443;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.logo p {
+    color: #858575;
+    font-size: 13px;
+}
+
+/* JUDUL */
+.login-box h2 {
+    color: #355443;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.description {
+    text-align: center;
+    color: #77776b;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+/* PESAN ERROR */
+.error {
+    background: #f5dddd;
+    color: #a34f4f;
+    border: 1px solid #e8c5c5;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #454b3e;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dfd2bd;
+    border-radius: 8px;
+    background: #fffdf8;
+    color: #454b3e;
+    font-size: 13px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #aaa99b;
+}
+
+.form-group input:focus {
+    border-color: #557c68;
+    box-shadow: 0 0 0 3px rgba(85, 124, 104, 0.12);
+}
+
+/* TOMBOL LOGIN */
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    background: #355443;
+    color: #fff8e9;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-box button:hover {
+    background: #557c68;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #999789;
+    font-size: 11px;
+    margin-top: 28px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .login-box {
+        padding: 30px 22px;
+    }
+
+    .logo h1 {
+        font-size: 26px;
+    }
+}

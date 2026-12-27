@@ -1,0 +1,1626 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8eedb;
+    color: #454b3e;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 20px;
+    background-color: #355443;
+    color: #fff8e9;
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+    color: #fff4df;
+}
+
+.logo i {
+    font-size: 23px;
+}
+
+.logo small {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-top: 7px;
+    color: #d9dfd0;
+}
+
+.menu-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #bdcbbd;
+    margin: 45px 0 15px 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: #f8eedb;
+    text-decoration: none;
+    padding: 14px 15px;
+    margin-bottom: 9px;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar a i {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #e0b6b5;
+    color: #354638;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+/* KONTEN UTAMA */
+.main {
+    margin-left: 240px;
+    padding: 35px;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.welcome-text,
+.section-label {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #a77b69;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #355443;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #8a8578;
+    margin: 0;
+}
+
+/* ADMIN */
+.admin {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #fff8e9;
+    padding: 12px 18px;
+    border: 1px solid #eadcc6;
+    border-radius: 13px;
+}
+
+.admin-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e0b6b5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #355443;
+    font-size: 19px;
+}
+
+.admin small,
+.admin strong {
+    display: block;
+}
+
+.admin small {
+    color: #928a7c;
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.admin strong {
+    color: #355443;
+    font-size: 14px;
+}
+
+/* KARTU STATISTIK */
+.stat-card {
+    height: 100%;
+    background-color: #fff8e9;
+    border: 1px solid #e9dcc7;
+    border-radius: 17px;
+    padding: 23px;
+    box-shadow: 0 4px 13px rgba(75, 65, 45, 0.06);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 17px rgba(75, 65, 45, 0.10);
+}
+
+.stat-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.cream-icon {
+    background-color: #efe3c9;
+    color: #8b7351;
+}
+
+.green-icon {
+    background-color: #dce9d9;
+    color: #355443;
+}
+
+.pink-icon {
+    background-color: #f1dada;
+    color: #a75f78;
+}
+
+.beige-icon {
+    background-color: #ead9c8;
+    color: #8a684e;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: #898273;
+    margin-bottom: 7px;
+}
+
+.stat-card h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #355443;
+    margin-bottom: 7px;
+}
+
+.stat-card small {
+    color: #a49b8d;
+    font-size: 11px;
+}
+
+/* KONTEN TABEL */
+.content {
+    background-color: #fff8e9;
+    padding: 25px;
+    border-radius: 17px;
+    border: 1px solid #e9dcc7;
+    box-shadow: 0 4px 13px rgba(75, 65, 45, 0.06);
+}
+
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.content-header h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #355443;
+    margin-bottom: 7px;
+}
+
+.section-subtitle {
+    color: #958c7d;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* TOMBOL */
+.btn-petcare {
+    background-color: #355443;
+    color: #fff8e9;
+    border-radius: 9px;
+    padding: 10px 17px;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-petcare:hover {
+    background-color: #557c68;
+    color: white;
+}
+
+/* TABEL */
+.table {
+    margin-bottom: 0;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #355443;
+    color: #fff8e9;
+    font-weight: 600;
+    padding: 15px;
+    border: none;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 15px;
+    color: #59594e;
+    border-bottom: 1px solid #eee3d2;
+}
+
+.table tbody tr:hover td {
+    background-color: #f8f0e3;
+}
+
+.nama-hewan {
+    color: #355443 !important;
+    font-weight: bold;
+}
+
+.nama-hewan i {
+    color: #b88778;
+    margin-right: 6px;
+}
+
+.kosong {
+    text-align: center;
+    padding: 35px !important;
+    color: #999080 !important;
+}
+
+.kosong i {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.kosong p {
+    margin: 0;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 25px 10px 5px;
+    color: #9b927f;
+    font-size: 11px;
+}
+
+.footer i {
+    color: #cf9292;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .main {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px;
+    }
+
+    .logo {
+        text-align: left;
+    }
+
+    .menu-label {
+        margin-top: 20px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 5px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .content-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =========================
+   HALAMAN DATA PASIEN
+========================= */
+
+/* Foto Hewan */
+.foto {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #eadcc7;
+}
+
+.foto-kosong {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background-color: #efe3d2;
+    color: #9b8b74;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+}
+
+/* Nama Hewan */
+.nama-hewan {
+    color: #355443 !important;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nama-hewan i {
+    color: #b88778;
+    margin-right: 5px;
+}
+
+/* Status Pemeriksaan */
+.status-sudah {
+    display: inline-block;
+    background-color: #dce9d9;
+    color: #355443;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.status-belum {
+    display: inline-block;
+    background-color: #f1dada;
+    color: #965d66;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Tombol Aksi */
+.aksi {
+    white-space: nowrap;
+}
+
+.btn-aksi {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.btn-aksi.edit {
+    background-color: #ead9bd;
+    color: #80613e;
+}
+
+.btn-aksi.edit:hover {
+    background-color: #d9bd91;
+}
+
+.btn-aksi.hapus {
+    background-color: #f1dada;
+    color: #a75f78;
+}
+
+.btn-aksi.hapus:hover {
+    background-color: #e0b6b5;
+    color: #fff;
+}
+
+/* Tabel Data Pasien */
+.table {
+    min-width: 950px;
+}
+
+/* Tampilan Kosong */
+.kosong {
+    text-align: center;
+    padding: 35px !important;
+    color: #999080 !important;
+}
+
+.kosong i {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.kosong p {
+    margin: 0;
+}
+
+/* Responsif */
+@media (max-width: 700px) {
+    .content {
+        padding: 18px;
+    }
+}
+
+/* =========================
+   FORM TAMBAH PASIEN
+========================= */
+
+.form-box {
+    max-width: 850px;
+    background-color: #fff8e9;
+    padding: 30px;
+    border-radius: 17px;
+    border: 1px solid #e9dcc7;
+    box-shadow: 0 4px 13px rgba(75, 65, 45, 0.06);
+}
+
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form-heading-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    background-color: #dce9d9;
+    color: #355443;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.form-heading h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #355443;
+    margin-bottom: 5px;
+}
+
+.form-heading p {
+    color: #958c7d;
+    font-size: 12px;
+    margin: 0;
+}
+
+.form-box hr {
+    border-color: #e9dcc7;
+    margin-bottom: 25px;
+}
+
+/* Label dan Input */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #355443;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group .form-control,
+.form-group .form-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9cbb6;
+    border-radius: 9px;
+    background-color: #fffdf8;
+    font-size: 14px;
+    color: #4a4a3d;
+}
+
+.form-group .form-control:focus,
+.form-group .form-select:focus {
+    border-color: #557c68;
+    box-shadow: 0 0 0 3px rgba(85, 124, 104, 0.13);
+    background-color: #fffdf8;
+}
+
+/* Radio Button */
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #fffdf8;
+    border: 1px solid #e9dcc7;
+    padding: 13px;
+    border-radius: 9px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    font-weight: normal;
+    color: #59594e;
+    cursor: pointer;
+}
+
+.radio-group input {
+    width: auto;
+    accent-color: #355443;
+}
+
+/* Petunjuk Form */
+.form-hint {
+    display: block;
+    margin-top: 8px;
+    color: #958c7d;
+    font-size: 11px;
+}
+
+/* Tombol Form */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e9dcc7;
+}
+
+.btn-petcare {
+    background-color: #355443;
+    color: #fff8e9;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn-petcare:hover {
+    background-color: #557c68;
+    color: white;
+}
+
+.btn-kembali {
+    background-color: #eadfce;
+    color: #555345;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn-kembali:hover {
+    background-color: #d9cbb6;
+    color: #355443;
+}
+
+/* Tampilan Mobile */
+@media (max-width: 700px) {
+    .form-box {
+        padding: 20px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+}
+
+
+/* =====================================
+   HALAMAN PEMERIKSAAN PETCARE
+===================================== */
+
+/* Kartu tabel dan formulir */
+.main .content {
+    width: 100%;
+    background-color: #fff8e9;
+    padding: 25px;
+    border-radius: 17px;
+    border: 1px solid #e9dcc7;
+    box-shadow: 0 4px 13px rgba(75, 65, 45, 0.06);
+    margin-bottom: 25px;
+}
+
+/* Judul bagian */
+.main .content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.main .content-header h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #355443;
+    margin: 0;
+}
+
+/* Pembungkus tabel */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+/* Tabel pemeriksaan */
+.table-wrapper table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+
+.table-wrapper th {
+    background-color: #e8eee3;
+    color: #355443;
+    padding: 14px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    border-bottom: 1px solid #d8dfd2;
+}
+
+.table-wrapper td {
+    background-color: #fff8e9;
+    color: #59594e;
+    padding: 14px 12px;
+    font-size: 13px;
+    border-bottom: 1px solid #eee3d2;
+    vertical-align: middle;
+}
+
+.table-wrapper tbody tr:hover td {
+    background-color: #f8f0e3;
+}
+
+/* Kolom kosong */
+.table-wrapper .kosong {
+    text-align: center;
+    padding: 30px !important;
+    color: #999080;
+}
+
+/* Tombol Edit dan Hapus */
+.aksi {
+    white-space: nowrap;
+}
+
+.aksi a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-right: 3px;
+    transition: 0.2s;
+}
+
+.aksi .edit {
+    background-color: #ead9bd;
+    color: #80613e;
+}
+
+.aksi .edit:hover {
+    background-color: #d9bd91;
+    color: #594a32;
+}
+
+.aksi .hapus {
+    background-color: #f1dada;
+    color: #a75f78;
+}
+
+.aksi .hapus:hover {
+    background-color: #e0b6b5;
+    color: #713f3f;
+}
+
+/* Form pemeriksaan */
+.main .content .form-group {
+    margin-bottom: 20px;
+}
+
+.main .content .form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #355443;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.main .content .form-group input,
+.main .content .form-group select,
+.main .content .form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9cbb6;
+    border-radius: 9px;
+    background-color: #fffdf8;
+    color: #4a4a3d;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.main .content .form-group textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+.main .content .form-group input:focus,
+.main .content .form-group select:focus,
+.main .content .form-group textarea:focus {
+    outline: none;
+    border-color: #557c68;
+    box-shadow: 0 0 0 3px rgba(85, 124, 104, 0.13);
+}
+
+/* Tombol Simpan dan Update */
+.btn-simpan {
+    background-color: #355443;
+    color: #fff8e9;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 18px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-simpan:hover {
+    background-color: #557c68;
+}
+
+/* Tombol batal */
+.main .content a.batal {
+    color: #557c68;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+/* Pesan pemberitahuan */
+.pesan {
+    background-color: #dce9d9;
+    color: #355443;
+    padding: 13px 16px;
+    border: 1px solid #c9ddc8;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+    .main .content {
+        padding: 18px;
+    }
+
+    .main .content-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-simpan {
+        width: 100%;
+    }
+}
+/* Khusus halaman pemeriksaan */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #355b46;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5d5bd;
+    border-radius: 8px;
+    background: #fffdf8;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #557c68;
+}
+
+.btn-simpan {
+    background: #355b46;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-simpan:hover {
+    background: #294735;
+}
+
+.pesan {
+    background: #e0eddf;
+    color: #355b46;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   PERBAIKAN TAMPILAN PEMERIKSAAN
+================================= */
+
+/* Card tabel dan form */
+.main .content {
+    background: #fffaf0;
+    padding: 23px;
+    border-radius: 18px;
+    border: 1px solid #eadbc2;
+    box-shadow: 0 3px 12px rgba(80, 65, 40, 0.06);
+    margin-bottom: 25px;
+}
+
+/* Judul bagian */
+.main .content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main .content h3 {
+    color: #355b46;
+    font-size: 21px;
+    margin-bottom: 18px;
+    font-family: Georgia, serif;
+}
+
+/* Tabel */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.main .content table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 0;
+}
+
+.main .content table th {
+    background: #355b46;
+    color: white;
+    padding: 15px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.main .content table td {
+    background: white;
+    color: #594b4b;
+    padding: 15px 13px;
+    border-bottom: 1px solid #eadbc2;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.main .content table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Nama hewan */
+.main .content table td:nth-child(3) {
+    color: #355443 !important;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Tombol Edit dan Hapus */
+.main .content .aksi a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin: 2px;
+    color: white;
+}
+
+.main .content .aksi .edit {
+    background: #e9bd78;
+}
+
+.main .content .aksi .edit:hover {
+    background: #d9a95e;
+}
+
+.main .content .aksi .hapus {
+    background: #df9fa7;
+}
+
+.main .content .aksi .hapus:hover {
+    background: #cf8490;
+}
+
+/* Form pemeriksaan */
+.main .content .form-group {
+    margin-bottom: 20px;
+}
+
+.main .content .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #355b46;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.main .content .form-group input,
+.main .content .form-group select,
+.main .content .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfcfb6;
+    border-radius: 9px;
+    background: #fffdf9;
+    color: #594b4b;
+    font-size: 14px;
+}
+
+.main .content .form-group textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+.main .content .form-group input:focus,
+.main .content .form-group select:focus,
+.main .content .form-group textarea:focus {
+    outline: none;
+    border-color: #557c68;
+    box-shadow: 0 0 0 3px rgba(85, 124, 104, 0.10);
+}
+
+.jadwal-section {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #dfcfb6;
+    border-radius: 12px;
+    background: #f8f5ef;
+}
+
+.jadwal-section h4 {
+    margin: 0 0 5px;
+    color: #355b46;
+}
+
+/* Tombol simpan */
+.btn-simpan {
+    background: #355b46;
+    color: white;
+    padding: 11px 19px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-simpan:hover {
+    background: #294735;
+}
+
+/* Pesan pemberitahuan */
+.pesan {
+    background: #e0eddf;
+    color: #355b46;
+    padding: 13px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Tampilan HP */
+@media (max-width: 800px) {
+    .main .content {
+        padding: 16px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+}
+
+/* ===== TOMBOL EDIT DAN HAPUS ===== */
+
+.main .content table td.aksi {
+    white-space: nowrap;
+    min-width: 105px;
+}
+
+.main .content table td.aksi a.edit,
+.main .content table td.aksi a.hapus {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    margin: 3px 2px;
+    border-radius: 7px;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 600;
+    color: #355b46 !important;
+    border: none;
+    transition: 0.2s;
+}
+
+/* Tombol Edit */
+.main .content table td.aksi a.edit {
+    background: #ecd8b5;
+}
+
+.main .content table td.aksi a.edit:hover {
+    background: #dfc18f;
+}
+
+/* Tombol Hapus */
+.main .content table td.aksi a.hapus {
+    background: #e9c5c8;
+    color: #985b65 !important;
+}
+
+.main .content table td.aksi a.hapus:hover {
+    background: #dfadb3;
+}
+
+/* ===== JARAK TABEL DAN FORM ===== */
+
+#form-pemeriksaan {
+    margin-top: 30px !important;
+}
+
+/* Jarak bawah card tabel */
+.main .content:has(.table-wrapper) {
+    margin-bottom: 30px !important;
+}
+
+/* ===== TOMBOL EDIT DAN HAPUS PEMERIKSAAN ===== */
+
+.btn-edit,
+.btn-hapus {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 12px;
+    margin: 3px 2px;
+    border-radius: 7px;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    transition: 0.2s;
+}
+
+/* Tombol Edit */
+.btn-edit {
+    background: #ecd8b5;
+    color: #66502f !important;
+}
+
+.btn-edit:hover {
+    background: #dfc18f;
+    color: #4d3b21 !important;
+}
+
+/* Tombol Hapus */
+.btn-hapus {
+    background: #e9c5c8;
+    color: #985b65 !important;
+}
+
+.btn-hapus:hover {
+    background: #dfadb3;
+    color: #75414a !important;
+}
+
+/* Posisi tombol dalam tabel */
+.table td:last-child {
+    min-width: 125px;
+    white-space: nowrap;
+}
+
+/* ===== JARAK TABEL DAN FORM ===== */
+
+.main > .content {
+    margin-bottom: 30px !important;
+}
+
+#form-pemeriksaan {
+    scroll-margin-top: 25px;
+}
+/* TOMBOL EDIT DAN HAPUS PEMERIKSAAN */
+.btn-edit,
+.btn-hapus {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    margin: 3px 2px;
+    white-space: nowrap;
+}
+
+/* Tombol Edit */
+.btn-edit {
+    background-color: #efd6ad !important;
+    color: #795b2e !important;
+}
+
+.btn-edit:hover {
+    background-color: #e4c18c !important;
+    color: #65471f !important;
+}
+
+/* Tombol Hapus */
+.btn-hapus {
+    background-color: #f1d6d8 !important;
+    color: #a65360 !important;
+}
+
+.btn-hapus:hover {
+    background-color: #e7bfc3 !important;
+    color: #873d49 !important;
+}
+
+/* =================================
+   TAMBAHAN TABEL DATA PASIEN
+================================= */
+
+/* Tabel pasien mengikuti tampilan tabel pemeriksaan */
+.main .content .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.main .content .table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    background: #fffdf8;
+    margin-bottom: 0;
+}
+
+.main .content .table thead th {
+    background: #355b46;
+    color: white;
+    padding: 15px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+    border: none;
+}
+
+.main .content .table tbody td {
+    background: white;
+    color: #594b4b;
+    padding: 15px 13px;
+    border-bottom: 1px solid #eadbc2;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.main .content .table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.main .content .table tbody tr:hover td {
+    background: #f8f0e3;
+}
+
+/* Foto pasien */
+.main .content .table .foto {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Tombol edit dan hapus */
+.main .content .table .btn-aksi {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 2px;
+    font-size: 13px;
+}
+
+.main .content .table .btn-aksi.edit {
+    background: #ead9bd;
+    color: #80613e;
+}
+
+.main .content .table .btn-aksi.edit:hover {
+    background: #d9bd91;
+}
+
+.main .content .table .btn-aksi.hapus {
+    background: #f1dada;
+    color: #a75f78;
+}
+
+.main .content .table .btn-aksi.hapus:hover {
+    background: #e0b6b5;
+    color: #713f3f;
+}
+
+/* Kolom aksi */
+.main .content .table td.aksi {
+    white-space: nowrap;
+    min-width: 90px;
+}
+
+
+/* PERBAIKAN KALENDER PETCARE */
+.main .stat-card.calendar-card {
+    padding: 20px !important;
+    min-height: 188px;
+    height: auto;
+}
+
+.main .calendar-card .calendar-heading {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 14px;
+}
+
+.main .calendar-card .calendar-heading p {
+    font-size: 12px;
+    color: #858575;
+    margin: 0 0 5px;
+}
+
+.main .calendar-card .calendar-heading h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #355443;
+    margin: 0;
+}
+
+.main .calendar-card .calendar-grid {
+    display: grid !important;
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+    gap: 5px !important;
+    width: 100%;
+    text-align: center;
+}
+
+.main .calendar-card .calendar-day-name {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    color: #858575;
+    text-align: center;
+    padding: 5px 0;
+}
+
+.main .calendar-card .calendar-date {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    height: 24px;
+    font-size: 11px;
+    color: #59594e;
+    border-radius: 50%;
+}
+
+.main .calendar-card .calendar-date.hari-ini {
+    background: #355443 !important;
+    color: #fff8e9 !important;
+    font-weight: bold;
+}
+
+.main .calendar-card .calendar-note {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-size: 10px;
+    color: #858575;
+}
+
+.main .calendar-card .calendar-note span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #355443;
+}
+
+/* MEMENDEKKAN KARTU STATISTIK DASHBOARD */
+.main .row.g-4.mb-4 > div:nth-child(-n+3) .stat-card {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+}
+
+/* Membuat informasi jadwal dokter sejajar */
+.jadwal-item {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+}
+
+.dokter-info {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex: 1 !important;
+}
+
+.dokter-info strong,
+.dokter-info small {
+    white-space: nowrap !important;
+}
+
+.jam-dokter {
+    margin-left: auto !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+/* PetCare Friends */
+.petcare-friends {
+    text-align: center;
+    margin-top: 24px;
+    padding-bottom: 5px;
+}
+
+.petcare-animals {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    font-size: 25px;
+}
+
+.petcare-animals span {
+    display: inline-block;
+    animation: petBounce 2s ease-in-out infinite;
+}
+
+.petcare-animals span:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.petcare-friends p {
+    color: #557c68;
+    font-size: 13px;
+    margin: 7px 0 0;
+    font-weight: 500;
+}
+
+@keyframes petBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+/* MENYAMAKAN JADWAL KONTROL DENGAN FORM PEMERIKSAAN */
+
+.jadwal-section {
+    font-family: Georgia, serif;
+    background-color: #fff8e9;
+    border: 1px solid #e9dcc7;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.jadwal-section h2 {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #355443;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.jadwal-section p  {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #958c7d;
+}
+
+.jadwal-section .form-group label {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #355b46;
+    font-weight: bold;
+}
+
+.jadwal-section input,
+.jadwal-section textarea {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #fffdf9;
+    border: 1px solid #dfcfb6;
+    color: #594b4b;
+    border-radius: 9px;
+    padding: 12px;
+}
+
+/* aksi tabel jadwal kontrol */
+/* ===== Tombol Aksi ===== */
+.form-aksi-jadwal {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn-jadwal {
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-jadwal.selesai {
+    background: #dce8d6;
+    color: #365745;
+}
+
+.btn-jadwal.terlewat {
+    background: #f3d9d9;
+    color: #b04a5a;
+}
+
+.btn-jadwal.batal {
+    background: #e8e2d8;
+    color: #6f675b;
+}
+
+/* ===== Badge Status ===== */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-badge.selesai {
+    background: #dce8d6;
+    color: #365745;
+}
+
+.status-badge.terlewat {
+    background: #f3d9d9;
+    color: #b04a5a;
+}
+
+.status-badge.batal,
+.status-badge.dibatalkan {
+    background: #e8e2d8;
+    color: #6f675b;
+}
+
+.status-badge.terjadwal,
+.status-badge.menunggu {
+    background: #fdf0c9;
+    color: #8a6a12;
+}
